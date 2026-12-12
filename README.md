@@ -1,7 +1,5 @@
 # TPS Groupe
 
-*Anciennement TPS Studios.*
-
 **Le lanceur de TPS Groupe : l'endroit où tous nos projets et leurs contenus sont réunis.**
 Cartes, livrées, bus, girouettes, packs IA… Un seul programme pour tout trouver, installer, mettre à jour et lancer.
 
